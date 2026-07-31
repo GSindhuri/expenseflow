@@ -1,0 +1,32 @@
+# Secrets / config
+.env
+.env.*
+!.env.example
+
+# Databases (contain real data)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Backup of pre-scrub git history (contains rotated secrets)
+.git.backup*/
